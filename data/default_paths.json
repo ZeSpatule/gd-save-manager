@@ -1,0 +1,5 @@
+{
+    "path_gm": "%LOCALAPPDATA%/GeometryDash/CCGameManager.dat",
+    "path_ll": "%LOCALAPPDATA%/GeometryDash/CCLocalLevels.dat",
+    "output": "%USERPROFILE%/Downloads"
+}
